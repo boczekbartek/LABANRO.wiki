@@ -2,7 +2,7 @@
 * skompilowac workspace komendą `$ catkin_make`;
 * zasourcować paczki z workspace'a poleceniem `$ source devel/setup.bash`;
 * aby wykonać zamianę z parametrów D-H na URDF należy wykorzystać program [dh_to_urdf.cpp](https://github.com/boczekbartek/LABANRO/blob/master/lab02/src/dh_to_urdf.cpp), który po kompilacji
-znajduje się w folderze devel/lib.lab02. Uruchomiony bezparametrowo wyliczy URDFa z domyślnych parametrów.
+znajduje się w folderze _devel/lib.lab02_. Uruchomiony bezparametrowo wyliczy URDFa z domyślnych parametrów.
 Chcąc policzyć parametry URDF z własnych D-H należy wpisać je w parametrach wywołania programu w następującej kolejności oddzielająć spacją: a1 a2 d3 theta1 theta2;
 * powyższy program zwraca na konsolę wyliczone parametry URDF oraz w katalogu [lab02/urdf](https://github.com/boczekbartek/LABANRO/tree/master/lab02/urdf) tworzy plik [xacro_file.xml](https://github.com/boczekbartek/LABANRO/blob/master/lab02/urdf/xacro_file.xml) zawierający gotowe makra do skopiowania do pliku URDF naszego projektu; 
 * następnie kopiujemy zawartość pliku [xacro_file.xml](https://github.com/boczekbartek/LABANRO/blob/master/lab02/urdf/xacro_file.xml) do wybranego modelu URDF ([fixed](https://github.com/boczekbartek/LABANRO/blob/master/lab02/urdf/fixedjoints.xacro) (ze stałymi stawami) albo [moving](https://github.com/boczekbartek/LABANRO/blob/master/lab02/urdf/movingjoints.xacro)) (z ruchomymi)
