@@ -8,5 +8,8 @@ Chcąc policzyć parametry URDF z własnych D-H należy wpisać je w parametrach
 * następnie kopiujemy zawartość pliku [xacro_file.xml](https://github.com/boczekbartek/LABANRO/blob/master/lab02/urdf/xacro_file.xml) do wybranego modelu URDF ([fixed](https://github.com/boczekbartek/LABANRO/blob/master/lab02/urdf/fixedjoints.xacro) (ze stałymi stawami) albo [moving](https://github.com/boczekbartek/LABANRO/blob/master/lab02/urdf/movingjoints.xacro)) (z ruchomymi)
 * istnieją 3 możliwe opcji uruchomienia projektu
  1. symulacja szablonu URDF ze stałými stawami -> polecenie` $ roslaunch lab02 fixed.launch`
+![.](https://github.com/boczekbartek/LABANRO/blob/master/lab02/media/rosgraphfixed.png)
  2. symulacja szablonu URDF z ruchomymi stawami z możliwością ich poruszania za pomocą suwaków gui -> polecenie `$ roslaunch lab02 moving.launch`
+![.](https://github.com/boczekbartek/LABANRO/blob/master/lab02/media/rosgraphmoving.png)
  3. symulacja szablonu URDF z ruchomymi stawami z automatycznym ruchem z pliku [state_publisher.cpp](https://github.com/boczekbartek/LABANRO/blob/master/lab02/src/state_publisher.cpp) -> polecenie `$roslaunch lab02 movingcpp.launch`
+![.](https://github.com/boczekbartek/LABANRO/blob/master/lab02/media/rosgraphcpp.png)
