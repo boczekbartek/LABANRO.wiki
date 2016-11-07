@@ -1,1 +1,1 @@
-s
+Repozytorium LABANRO zawiera wszystkie pliki źródłowe używane na labolatorium z przedmiotu ARNO (Anatomia Robotów) na Wydziale Elektroniki i Technik Informacyjnych Politechniki Warszawskiej
