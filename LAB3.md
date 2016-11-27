@@ -5,4 +5,6 @@
 * zasourcować paczki z workspace'a poleceniem $ source devel/setup.bash
 
 
+**Pliki:**
+
 **Schemat komunikacji:**
