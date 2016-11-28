@@ -23,3 +23,5 @@ Węzeł hostuje parametrt końcówki za pomocą ręcznie wyznaczonych wzorów ki
 
 
 **Schemat komunikacji:**
+
+![](https://raw.githubusercontent.com/boczekbartek/LABANRO/master/anrobot_description/rosgraph.jpg)
