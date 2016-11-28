@@ -2,11 +2,16 @@
 
 **Instrukcja uruchomienia:**
 * skompilowac workspace komendą 
-$ catkin_make
+
+ $ catkin_make
 * zasourcować paczki z workspace'a poleceniem 
-$ source devel/setup.bash
-* odpalić RVIZa $ roslaunch anrobot_description fwd_kinematicsdisplay.launch
+
+ $ source devel/setup.bash
+* odpalić RVIZa
+
+ $ roslaunch anrobot_description fwd_kinematicsdisplay.launch
 * okreslic, czy chcemy wywołać wizualizację wyliczając końcówkę przy pomocy _simple_fwd.cpp_, czy _kdl_fwd.cpp_ za pomocą
+
  $ rosrun anrobot_description set_param arg,
     gdzie arg: 0 dla kinematyki prostej, 1 dla KDL
 
