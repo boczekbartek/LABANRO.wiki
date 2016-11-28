@@ -11,5 +11,15 @@
 
 Nasłuchuje na /joint_states, wywołuje węzły wyliczające parametry końcówki za pomocą kinematyki prostej lub kdl oraz publikuje parametry końcówki jako markera.
 
+* _kdl_fwd.cpp_
+
+Węzeł hostuje parametry końcówki używająć biblioteki kdl.
+
+* _simple_fwd.cpp_
+
+Węzeł hostuje parametrt końcówki za pomocą ręcznie wyznaczonych wzorów kinematyki prostej.
+
+
+
 
 **Schemat komunikacji:**
