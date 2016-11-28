@@ -6,5 +6,6 @@
 
 
 **Pliki:**
+_set_param.cpp_
 
 **Schemat komunikacji:**
