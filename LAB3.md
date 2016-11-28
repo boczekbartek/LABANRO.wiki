@@ -19,7 +19,9 @@ Węzeł hostuje parametry końcówki używająć biblioteki kdl.
 
 Węzeł hostuje parametrt końcówki za pomocą ręcznie wyznaczonych wzorów kinematyki prostej.
 
+* _fwd_kinematicsdisplay.launch_
 
+Uruchamia potrzebne usługi i obrazuje model w RVIZ.
 
 
 **Schemat komunikacji:**
