@@ -6,6 +6,9 @@
 
 
 **Pliki:**
-_set_param.cpp_
+
+* _set_param.cpp_
+Nasłuchuje na /joint_states, wywołuje węzły wyliczające parametry końcówki za pomocą kinematyki prostej lub kdl oraz publikuje parametry końcówki jako markera.
+
 
 **Schemat komunikacji:**
