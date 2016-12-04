@@ -6,10 +6,10 @@
 **Instrukcja uruchomienia:**
 * skompilowac workspace komendą 
 
-  catkin_make
+  _catkin_make_
 * zasourcować paczki z workspace'a poleceniem 
 * uruchomić symulację za pomocą roslauncha komendą
-  roslaunch anrobot_description trajectory.launch 
+  _roslaunch anrobot_description trajectory.launch _
 
 **Pliki:**
 
