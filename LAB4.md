@@ -1,5 +1,8 @@
 # Generatory trajektorii
 
+**Opis:**
+
+
 **Instrukcja uruchomienia:**
 * skompilowac workspace komendą 
 
