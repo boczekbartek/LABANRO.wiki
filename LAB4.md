@@ -13,7 +13,7 @@
 * uruchomić symulację za pomocą roslauncha komendą
 
  $ roslaunch anrobot_description trajectory.launch
-  _roslaunch anrobot_description trajectory.launch_
+
 
 **Pliki:**
 
