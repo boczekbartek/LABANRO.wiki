@@ -1,9 +1,10 @@
 # Generatory trajektorii
 
 **Opis:**
+
 Rozwijamy system z poprzedniego laboratorium. Za pomocą interpolacji liniowej tworzymy węzeł interpolujący trajektorię, aby wyznaczyć położenie poszczególnych członów robota.
 
-dodatkowo ustawiamy znacznik typu pose, wizualizujemy go rvizem.
+Dodatkowo ustawiamy znacznik typu pose, wizualizujemy go rvizem.
 
 
 **Instrukcja uruchomienia:**
