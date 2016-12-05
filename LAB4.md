@@ -2,6 +2,8 @@
 
 **Opis:**
 
+Ustawiamy znacznik typu pose, wizualizujemy go rvizem.
+
 
 **Instrukcja uruchomienia:**
 * skompilowac workspace komendą 
@@ -13,7 +15,6 @@
 * uruchomić symulację za pomocą roslauncha komendą
 
  $ roslaunch anrobot_description trajectory.launch
-
 
 **Pliki:**
 
