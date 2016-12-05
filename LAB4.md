@@ -20,4 +20,5 @@ Dodatkowo ustawiamy znacznik typu pose, wizualizujemy go rvizem.
 
 **Pliki:**
 
+* _gen_trajectory.cpp_
 **Schemat komunikacji:**
