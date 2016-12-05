@@ -10,7 +10,7 @@ Dodatkowo ustawiamy znacznik typu pose, wizualizujemy go rvizem.
 **Instrukcja uruchomienia:**
 * skompilowac workspace komendą 
 
-  _catkin_make_
+ $ _catkin_make_
 * zasourcować paczki z workspace'a poleceniem 
 
  $ source devel/setup.bash
