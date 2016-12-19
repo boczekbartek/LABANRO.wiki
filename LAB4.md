@@ -18,13 +18,13 @@ Dodatkowo ustawiamy znacznik typu pose, wizualizujemy go rvizem.
 
  $ roslaunch anrobot_description trajectory.launch
 
-*uruchomić marker za pomocą polecenia
+* uruchomić marker za pomocą polecenia
 
  $ rosrun anrobot_description pose_param_talker
 
 **Pliki:**
 
 * _gen_trajectory.cpp_
-* _gen_pose.cpp
+* _gen_pose.cpp_
 
 **Schemat komunikacji:**
