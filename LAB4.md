@@ -18,7 +18,7 @@ Dodatkowo ustawiamy znacznik typu pose, wizualizujemy go rvizem.
 
  $ roslaunch anrobot_description trajectory.launch
 
-* uruchomić marker za pomocą polecenia
+* uruchomić marker za pomocą polecenia, podając parametry x y z predkosc
 
  $ rosrun anrobot_description pose_param_talker
 
