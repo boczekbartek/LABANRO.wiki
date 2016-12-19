@@ -28,3 +28,4 @@ Dodatkowo ustawiamy znacznik typu pose, wizualizujemy go rvizem.
 * _gen_pose.cpp_
 
 **Schemat komunikacji:**
+![](https://github.com/boczekbartek/LABANRO/blob/master/anrobot_description/rosgraph_lab4.jpg)
