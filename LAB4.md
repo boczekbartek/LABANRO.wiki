@@ -24,8 +24,8 @@ Dodatkowo ustawiamy znacznik typu pose, wizualizujemy go rvizem.
 
 **Pliki:**
 
-* _gen_trajectory.cpp_
-* _gen_pose.cpp_
+* _gen_trajectory.cpp_ - interpolacja liniowa ruchu robota
+* _gen_pose.cpp_ - interpolacja ruchu markera 
 
 **Schemat komunikacji:**
 ![](https://github.com/boczekbartek/LABANRO/blob/master/anrobot_description/rosgraph_lab4.jpg)
